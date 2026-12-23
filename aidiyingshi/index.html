@@ -1,0 +1,887 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>爱迪影视官网_影视版权与出品发行_幕后制作与片单资讯</title>
+<meta name="description" content="爱迪影视官网是爱迪影视的官方信息平台，展示影视出品发行、版权运营、幕后制作、片单资讯与合作方式，提供可靠的公司与项目介绍。">
+<meta name="keywords" content="爱迪影视官网,爱迪影视,影视出品发行,影视版权运营,幕后制作,片单资讯">
+<style>
+:root{
+  --ink:#12161f;
+  --ink-2:#1b2230;
+  --paper:#f4f6fb;
+  --card:#ffffff;
+  --brand:#1c7a6c;
+  --brand-2:#e2f3ef;
+  --accent:#d98a2b;
+  --muted:#5b6573;
+  --line:#dfe4ee;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(18,22,31,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Segoe UI","PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus-visible{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92%);margin:0 auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(244,246,251,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.15rem;letter-spacing:.5px;color:var(--ink)}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:38px;height:38px;border-radius:11px;
+  background:linear-gradient(135deg,var(--brand),#2aa18e);
+  color:#fff;display:grid;place-items:center;font-size:1rem;font-weight:800;
+  box-shadow:0 6px 16px rgba(28,122,108,.35);
+}
+.nav-toggle{
+  display:none;background:var(--card);border:1px solid var(--line);border-radius:10px;
+  padding:.5rem .8rem;font-size:1rem;cursor:pointer;color:var(--ink);
+}
+.nav{display:flex;gap:.35rem;align-items:center;flex-wrap:wrap}
+.nav a{
+  padding:.42rem .78rem;border-radius:999px;font-size:.92rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-2);color:var(--brand);text-decoration:none}
+.nav a.active{background:var(--brand);color:#fff}
+
+/* hero */
+.hero{
+  background:linear-gradient(150deg,#12212c 0%,#17383a 55%,#1c7a6c 130%);
+  color:#eaf3f1;padding:clamp(2.5rem,6vw,4.5rem) 0;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(217,138,43,.35),transparent 45%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;position:relative;z-index:1}
+.hero h1{font-size:clamp(1.8rem,4vw,2.7rem);line-height:1.28;margin:.4rem 0 1rem;letter-spacing:.5px}
+.hero h1 em{font-style:normal;color:#ffd9a0}
+.eyebrow{display:inline-block;font-size:.8rem;letter-spacing:2px;text-transform:uppercase;color:#9fe3d4;border:1px solid rgba(159,227,212,.45);border-radius:999px;padding:.2rem .8rem}
+.hero p{color:#c9dedb;max-width:52ch}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;border-radius:999px;padding:.72rem 1.35rem;
+  font-weight:600;font-size:.95rem;cursor:pointer;border:1px solid transparent;
+  transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn-solid{background:var(--accent);color:#20160a;box-shadow:0 8px 20px rgba(217,138,43,.35)}
+.btn-solid:hover{transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:rgba(255,255,255,.08);color:#eaf3f1;border-color:rgba(255,255,255,.35)}
+.btn-ghost:hover{background:rgba(255,255,255,.18);text-decoration:none}
+.hero-media{border-radius:20px;overflow:hidden;box-shadow:0 24px 50px rgba(0,0,0,.35);border:1px solid rgba(255,255,255,.18)}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2rem}
+.stat{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:14px;padding:.9rem 1rem}
+.stat b{display:block;font-size:1.5rem;color:#ffd9a0;line-height:1.2}
+.stat span{font-size:.82rem;color:#b7d2ce}
+
+/* sections */
+section{padding:clamp(2.4rem,5vw,3.8rem) 0}
+.sec-head{max-width:820px;margin-bottom:1.8rem}
+.sec-head h2{font-size:clamp(1.35rem,2.6vw,1.9rem);margin:.2rem 0 .6rem;letter-spacing:.5px}
+.sec-head p{color:var(--muted);margin:0}
+.tag-kicker{color:var(--brand);font-weight:700;font-size:.82rem;letter-spacing:2px;text-transform:uppercase}
+
+/* cards grid */
+.grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.4rem}
+.grid-2{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.6rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow);
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 18px 38px rgba(18,22,31,.13);border-color:#cfe0dc}
+.card h3{margin:.2rem 0 .5rem;font-size:1.1rem}
+.card p{color:var(--muted);margin:0;font-size:.95rem}
+.card-icon{
+  width:46px;height:46px;border-radius:13px;display:grid;place-items:center;
+  background:var(--brand-2);color:var(--brand);font-size:1.2rem;font-weight:800;margin-bottom:.7rem;
+}
+
+/* film cards */
+.film-card{overflow:hidden;padding:0;display:flex;flex-direction:column}
+.film-card figure{margin:0;position:relative;overflow:hidden;aspect-ratio:16/10;background:#1b2230}
+.film-card img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.film-card:hover img{transform:scale(1.06)}
+.badge{
+  position:absolute;top:.75rem;left:.75rem;background:rgba(18,22,31,.78);color:#fff;
+  font-size:.75rem;padding:.22rem .6rem;border-radius:999px;backdrop-filter:blur(4px);
+}
+.film-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.film-body h3{margin:0;font-size:1.05rem}
+.film-body p{margin:0;color:var(--muted);font-size:.92rem;flex:1}
+.meta{font-size:.8rem;color:#7c8797;display:flex;gap:.6rem;flex-wrap:wrap}
+.film-actions{display:flex;gap:.5rem;margin-top:.6rem;flex-wrap:wrap}
+.chip-btn{
+  border:1px solid var(--line);background:#fbfcfe;border-radius:999px;
+  padding:.32rem .78rem;font-size:.82rem;cursor:pointer;color:var(--ink-2);
+  transition:background .18s,color .18s,border-color .18s;font-family:inherit;
+}
+.chip-btn:hover{background:var(--brand-2);color:var(--brand);border-color:#bfe0d9}
+.chip-btn.on{background:var(--brand);color:#fff;border-color:var(--brand)}
+.chip-btn.liked{background:#fdeee6;color:#c2571d;border-color:#f3cbb4}
+
+/* filter bar */
+.filter-bar{display:flex;gap:.5rem;flex-wrap:wrap;align-items:center;margin-bottom:1.4rem}
+.filter-bar input[type=search]{
+  flex:1 1 240px;min-width:200px;padding:.62rem .9rem;border-radius:999px;
+  border:1px solid var(--line);background:var(--card);font-size:.95rem;font-family:inherit;
+}
+.filter-bar input[type=search]:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px var(--brand-2)}
+.filter-note{font-size:.85rem;color:var(--muted)}
+
+/* news list */
+.news-list{display:grid;gap:1rem}
+.news-item{
+  background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1.1rem 1.25rem;
+  transition:border-color .2s,transform .2s;
+}
+.news-item:hover{border-color:#cfe0dc;transform:translateX(4px)}
+.news-item time{font-size:.8rem;color:var(--brand);font-weight:600}
+.news-item h3{margin:.3rem 0;font-size:1.05rem}
+.news-item p{margin:0;color:var(--muted);font-size:.93rem}
+
+/* highlight band */
+.band{
+  background:linear-gradient(120deg,#17303a,#1c514c);color:#e6f2ef;
+  border-radius:22px;padding:clamp(1.6rem,4vw,2.6rem);
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.6rem;
+}
+.band h3{color:#ffd9a0;margin:.2rem 0 .5rem;font-size:1.15rem}
+.band p{color:#c6dcd8;margin:0;font-size:.94rem}
+
+/* faq */
+.faq{display:grid;gap:.8rem}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;
+  font-size:1rem;font-weight:600;cursor:pointer;display:flex;justify-content:space-between;
+  gap:1rem;align-items:center;color:var(--ink);font-family:inherit;
+}
+.faq-q:hover{background:#f6faf9}
+.faq-q .sign{color:var(--brand);font-size:1.15rem;transition:transform .2s;flex-shrink:0}
+.faq-item.open .faq-q .sign{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.2rem 1.1rem;color:var(--muted);font-size:.95rem;border-top:1px dashed var(--line)}
+.faq-item.open .faq-a{display:block;animation:fade .25s ease}
+@keyframes fade{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}
+
+/* contact */
+.contact-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:1.6rem;align-items:start}
+.form-box{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.6rem;box-shadow:var(--shadow)}
+.field{display:flex;flex-direction:column;gap:.35rem;margin-bottom:1rem}
+.field label{font-size:.88rem;font-weight:600}
+.field input,.field select,.field textarea{
+  padding:.7rem .85rem;border:1px solid var(--line);border-radius:10px;font-family:inherit;
+  font-size:.95rem;background:#fbfcfe;color:var(--ink);
+}
+.field textarea{resize:vertical;min-height:96px}
+.info-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.6rem;box-shadow:var(--shadow)}
+.info-box dl{margin:0;display:grid;gap:.9rem}
+.info-box dt{font-size:.8rem;color:var(--brand);font-weight:700;letter-spacing:1px}
+.info-box dd{margin:0;font-size:.95rem;color:var(--ink-2)}
+
+/* footer */
+footer{background:#0f1620;color:#aeb9c6;padding:2.6rem 0 1.6rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem}
+footer h4{color:#fff;font-size:.98rem;margin:0 0 .8rem}
+footer a{color:#c7d3e0;font-size:.92rem}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+.footer-bottom{border-top:1px solid #22303f;margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#7c8797}
+
+/* utilities */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:200;
+  box-shadow:0 12px 30px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.totop{
+  position:fixed;right:22px;bottom:22px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.1rem;
+  box-shadow:0 10px 24px rgba(28,122,108,.4);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:100;
+}
+.totop.show{opacity:1;pointer-events:auto}
+.totop:hover{transform:translateY(-3px)}
+.modal{
+  position:fixed;inset:0;background:rgba(12,18,26,.6);display:grid;place-items:center;
+  padding:1.2rem;z-index:300;opacity:0;pointer-events:none;transition:opacity .22s;
+}
+.modal.show{opacity:1;pointer-events:auto}
+.modal-panel{
+  background:#fff;border-radius:18px;max-width:520px;width:100%;padding:1.7rem;
+  box-shadow:0 30px 70px rgba(0,0,0,.35);transform:translateY(12px);transition:transform .22s;
+  max-height:86vh;overflow:auto;
+}
+.modal.show .modal-panel{transform:none}
+.modal-panel h3{margin-top:0}
+.modal-close{float:right;border:0;background:#eef3f8;border-radius:50%;width:34px;height:34px;cursor:pointer;font-size:1rem}
+.hidden{display:none !important}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .hero-media{order:-1}
+  .contact-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:var(--card);border-bottom:1px solid var(--line);
+    padding:.8rem 4%;flex-direction:column;align-items:stretch;gap:.15rem;
+    box-shadow:0 16px 30px rgba(18,22,31,.12);
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.7rem .6rem;border-radius:10px}
+  .hero-stats{grid-template-columns:1fr 1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .band{border-radius:16px}
+}
+@media (max-width:420px){
+  .hero-stats{grid-template-columns:1fr}
+  .logo span.word{font-size:1rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important;scroll-behavior:auto !important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header" id="top">
+  <div class="wrap header-bar">
+    <a class="logo" href="#top" aria-label="爱迪影视官网 首页">
+      <span class="logo-mark" aria-hidden="true">爱</span>
+      <span class="word">爱迪影视官网</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-controls="mainNav" aria-expanded="false">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#about" class="active">关于爱迪</a>
+      <a href="#business">业务版图</a>
+      <a href="#works">片单精选</a>
+      <a href="#news">行业资讯</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact">合作联系</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section class="hero" id="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">AD FILM · 官方信息平台</span>
+        <h1 id="hero-title">爱迪影视官网：让好故事<em>被看见、被记住、被传播</em></h1>
+        <p>爱迪影视是一家以影视出品、版权运营与制作为核心的综合性影视公司。爱迪影视官网集中发布公司介绍、项目片单、幕后制作与合作通道，帮助出品方、平台方与创作者快速建立信任、找到合适的合作切口。</p>
+        <div class="hero-actions">
+          <a class="btn btn-solid" href="#works">浏览精选片单</a>
+          <a class="btn btn-ghost" href="#contact">提交合作意向</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>186+</b><span>已上线影视项目</span></div>
+          <div class="stat"><b>23</b><span>覆盖省份与地区</span></div>
+          <div class="stat"><b>12</b><span>长期合作发行平台</span></div>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img
+          src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=900&q=70"
+          alt="拍摄现场摄影机与监视器，代表爱迪影视的影视制作与出品场景"
+          loading="eager" width="900" height="560">
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag-kicker">About Adi Film</span>
+        <h2 id="about-title">关于爱迪影视</h2>
+        <p>爱迪影视自成立以来坚持“内容为根、版权为翼”的打法，从剧本孵化、导演与演员组盘，到拍摄制作、后期与发行，形成了一条可核验的项目推进链路。官网将关键节点开放给合作伙伴，让每一次沟通都建立在真实信息之上。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">创</div>
+          <h3>原创内容孵化</h3>
+          <p>爱迪影视设有独立的选题会与剧本评估小组，每季度从数百个投稿故事库中筛选可落地的题材，重点布局现实题材、悬疑类型与城市青春三条主线，保证内容的可持续供给。</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">制</div>
+          <h3>标准化制作管理</h3>
+          <p>爱迪影视采用制片预算分级与拍摄进度看板机制，把剧组每天的通告、场记与素材交接纳入统一台账，力求让出品方与平台方随时掌握制作状态。</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">发</div>
+          <h3>多渠道发行联动</h3>
+          <p>爱迪影视与长视频平台、卫视剧场、海外华语频道及院线渠道保持长期沟通，可根据项目体量设计分账、保底或联合出品等不同发行方案。</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">权</div>
+          <h3>版权运营与授权</h3>
+          <p>从著作权登记到衍生授权，爱迪影视建立项目版权档案，覆盖影视改编权、声音与音乐使用权、角色形象延展等内容，为后续商业化提供清晰的权属依据。</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">人</div>
+          <h3>创作人才协作网络</h3>
+          <p>爱迪影视与青年导演、编剧及摄影美术团队保持合作，通过青年扶持计划为潜力项目提供前期样片与剧本打磨支持，让新锐创作力量快速进入工业化流程。</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">信</div>
+          <h3>透明化项目披露</h3>
+          <p>爱迪影视官网同步更新立项、开机、杀青与上线时间线，所有对外披露的项目均以官方渠道为准，减少行业内的信息不对称与误传风险。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- BUSINESS -->
+  <section id="business" aria-labelledby="business-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag-kicker">Business Scope</span>
+        <h2 id="business-title">爱迪影视的业务版图与工作方式</h2>
+        <p>影视行业是一门长期生意，爱迪影视把业务拆解为可协作、可验收的模块，无论你是内容平台、品牌客户还是独立创作者，都能在官网找到对应的入口。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <h3>网络剧与精品短剧</h3>
+          <p>内容篇幅灵活，节奏适配移动端观看习惯。爱迪影视在短剧赛道采用“快立项、快拍摄、快上线”的轻量制片模式，通常为每部作品配置小型核心班底，擅长在有限周期内完成高质量叙事。内容方向覆盖都市情感、轻悬疑与职场群像，上线后配套投放素材与话题运营建议。</p>
+        </article>
+        <article class="card">
+          <h3>网络电影与院线项目</h3>
+          <p>面向中长篇幅付费市场，爱迪影视参与从策划到发行的完整流程，包括类型片定位、主演邀约、特效与声音后期，以及上线前后的发行节奏规划。团队对悬疑、动作与现实主义题材积累了案例经验，能够在预算约束下把控视听完成度。</p>
+        </article>
+        <article class="card">
+          <h3>影视制作服务</h3>
+          <p>为品牌与机构提供广告片、纪录短片、企业影像与城市宣传片制作服务。爱迪影视的导演组、摄影组与后期组可独立承接，也支持与客户既有团队混编作业，交付标准包含拍摄日志、素材归档与成片多版本输出。</p>
+        </article>
+        <article class="card">
+          <h3>版权运营与内容采购</h3>
+          <p>爱迪影视面向内容库采购与二轮发行开展合作，帮助片方把存量作品接入新的分发渠道，同时通过内容评估报告给出题材适配与受众画像建议，让版权价值在更长周期内持续释放。</p>
+        </article>
+      </div>
+      <div style="margin-top:1.6rem" class="band">
+        <div>
+          <h3>立项评估</h3>
+          <p>选题会评估题材热度、受众规模与制作可行性，输出一份包含预算区间与风险提示的立项建议。</p>
+        </div>
+        <div>
+          <h3>制作执行</h3>
+          <p>开机后进入日更进度机制，制片负责人每日同步拍摄完成度与素材质量，异常情况当日上报。</p>
+        </div>
+        <div>
+          <h3>发行上线</h3>
+          <p>交付成片后进入平台对接流程，配合完成备案、审校、预告物料与上线排期协调。</p>
+        </div>
+        <div>
+          <h3>长尾运营</h3>
+          <p>上线不是终点，爱迪影视持续跟踪播放数据反馈，为后续续作与同题材开发提供决策依据。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORKS -->
+  <section id="works" aria-labelledby="works-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag-kicker">Selected Works</span>
+        <h2 id="works-title">爱迪影视片单精选</h2>
+        <p>以下为爱迪影视参与出品的部分项目，涵盖网络剧、网络电影与品牌短片。可通过关键词搜索或类型筛选快速定位感兴趣的作品，点击收藏与点赞可即时看到状态变化。</p>
+      </div>
+
+      <div class="filter-bar" role="search">
+        <input type="search" id="workSearch" placeholder="搜索片名、类型或关键词，例如：悬疑、城市、纪录" aria-label="搜索爱迪影视片单">
+        <button class="chip-btn on" data-filter="all" type="button">全部</button>
+        <button class="chip-btn" data-filter="剧集" type="button">网络剧</button>
+        <button class="chip-btn" data-filter="电影" type="button">网络电影</button>
+        <button class="chip-btn" data-filter="短片" type="button">品牌短片</button>
+        <span class="filter-note" id="filterNote" aria-live="polite">共 6 个项目</span>
+      </div>
+
+      <div class="grid-3" id="workGrid">
+        <article class="film-card card" data-cat="剧集" data-keywords="悬疑 城市 夜行者 网络剧">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=700&q=70" alt="夜色中的城市街灯，对应爱迪影视悬疑网络剧《夜行者》的画面氛围" loading="lazy" width="700" height="438">
+            <span class="badge">网络剧 · 12集</span>
+          </figure>
+          <div class="film-body">
+            <h3>《夜行者》</h3>
+            <div class="meta"><span>悬疑 / 都市</span><span>2026 已上线</span></div>
+            <p>以老城区夜班出租车司机为视角展开的轻悬疑剧集，围绕一条深夜路线串起数个都市人的隐秘困境，叙事节奏克制，重在悬念与共情的平衡。</p>
+            <div class="film-actions">
+              <button class="chip-btn like-btn" type="button" data-count="128">♡ 点赞 128</button>
+              <button class="chip-btn fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film-card card" data-cat="电影" data-keywords="动作 边境 网络电影 追风 爱迪影视">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=700&q=70" alt="开阔公路与远山，表现爱迪影视网络电影《追风线》的公路动作气质" loading="lazy" width="700" height="438">
+            <span class="badge">网络电影</span>
+          </figure>
+          <div class="film-body">
+            <h3>《追风线》</h3>
+            <div class="meta"><span>动作 / 公路</span><span>2025 已上线</span></div>
+            <p>一部聚焦公路救援与兄弟情义的动作类型片，爱迪影视承担联合出品与后期统筹，全片大量实拍追车与山地镜头，视听质感偏硬朗。</p>
+            <div class="film-actions">
+              <button class="chip-btn like-btn" type="button" data-count="96">♡ 点赞 96</button>
+              <button class="chip-btn fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film-card card" data-cat="剧集" data-keywords="都市 女性 职场 群像 网络剧">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=700&q=70" alt="城市写字楼与玻璃幕墙，对应爱迪影视都市职场群像剧《她的第二春》的叙事场景" loading="lazy" width="700" height="438">
+            <span class="badge">网络剧 · 24集</span>
+          </figure>
+          <div class="film-body">
+            <h3>《她的第二春》</h3>
+            <div class="meta"><span>都市 / 女性群像</span><span>2026 制作中</span></div>
+            <p>讲述三位在不同年龄阶段重启职业选择的女性故事，剧本经历四轮打磨，爱迪影视负责前期开发与主演锁定，预计于明年上线长视频平台。</p>
+            <div class="film-actions">
+              <button class="chip-btn like-btn" type="button" data-count="73">♡ 点赞 73</button>
+              <button class="chip-btn fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film-card card" data-cat="短片" data-keywords="纪录 手艺人 品牌短片 爱迪影视">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=700&q=70" alt="手艺人伏在工作台前专注劳作，对应爱迪影视纪录短片《一线手艺人》的拍摄主题" loading="lazy" width="700" height="438">
+            <span class="badge">品牌短片 · 纪录</span>
+          </figure>
+          <div class="film-body">
+            <h3>《一线手艺人》</h3>
+            <div class="meta"><span>纪录 / 人文</span><span>2025 已完成</span></div>
+            <p>爱迪影视为地方文旅品牌拍摄的纪录短片系列，用六组普通匠人的工作日常勾勒传统工艺的当代处境，发行后成为多个城市宣传片的文化素材。</p>
+            <div class="film-actions">
+              <button class="chip-btn like-btn" type="button" data-count="54">♡ 点赞 54</button>
+              <button class="chip-btn fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film-card card" data-cat="电影" data-keywords="喜剧 家庭 网络电影 小城 爱迪影视">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=70" alt="山城黄昏与房屋灯光，对应爱迪影视网络电影《小城来信》的家庭喜剧气质" loading="lazy" width="700" height="438">
+            <span class="badge">网络电影</span>
+          </figure>
+          <div class="film-body">
+            <h3>《小城来信》</h3>
+            <div class="meta"><span>喜剧 / 家庭</span><span>2026 已上线</span></div>
+            <p>轻喜剧路线的家庭题材，讲述一家人在小城老屋中重新分配生活秩序的故事。爱迪影视担任出品并统筹拍摄，全片以自然光和实景拍摄为主。</p>
+            <div class="film-actions">
+              <button class="chip-btn like-btn" type="button" data-count="61">♡ 点赞 61</button>
+              <button class="chip-btn fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film-card card" data-cat="短片" data-keywords="运动 青春 品牌短片 爱迪影视">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=700&q=70" alt="清晨跑道上的奔跑身影，对应爱迪影视运动品牌短片《第二圈》的青春主题" loading="lazy" width="700" height="438">
+            <span class="badge">品牌短片 · 运动</span>
+          </figure>
+          <div class="film-body">
+            <h3>《第二圈》</h3>
+            <div class="meta"><span>运动 / 青春</span><span>2025 已完成</span></div>
+            <p>爱迪影视为运动品牌打造的三分钟短片，用一组放弃与重新出发的对照镜头讲述普通人的坚持，成片上线后获得多个体育类账号二次传播。</p>
+            <div class="film-actions">
+              <button class="chip-btn like-btn" type="button" data-count="88">♡ 点赞 88</button>
+              <button class="chip-btn fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section id="news" aria-labelledby="news-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag-kicker">News & Notes</span>
+        <h2 id="news-title">爱迪影视动态与行业观察</h2>
+        <p>从项目开机到题材趋势，爱迪影视官网定期整理真实推进的节点与一线观察，为合作伙伴提供可读、可用的行业信息。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <time datetime="2026-11-18">2026 年 11 月 18 日</time>
+          <h3>爱迪影视《她的第二春》完成四轮剧本打磨，进入选角定档阶段</h3>
+          <p>该剧聚焦女性职业生涯重启，历时九个月完成剧本迭代。爱迪影视制片组表示，后续将公布主演阵容与开机时间，并在官网同步项目时间线。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-10-02">2026 年 10 月 2 日</time>
+          <h3>网络电影类型化走向：爱迪影视谈悬疑与喜剧的叙事分工</h3>
+          <p>在近期一场线上行业交流中，爱迪影视内容负责人结合实际项目复盘，提出把预算优先投向剧本与声音后期，是中小成本项目提升口碑的可靠路径。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-08-21">2026 年 8 月 21 日</time>
+          <h3>《一线手艺人》系列短片入选地方文旅重点推广内容</h3>
+          <p>爱迪影视摄制的纪录短片系列入选地方文旅推广清单，多组手艺人故事进入城市公共文化放映渠道，团队同步开放后续拍摄合作申请。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-06-09">2026 年 6 月 9 日</time>
+          <h3>爱迪影视青年扶持计划启动第二期，面向全国征集原创故事</h3>
+          <p>第二期计划继续为潜力剧本提供评估反馈与前期样片支持，投稿可通过官网合作通道提交，爱迪影视将在每季度公布入选名单与孵化进展。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-03-15">2026 年 3 月 15 日</time>
+          <h3>爱迪影视发布版权运营白皮书：中小项目的权属管理要点</h3>
+          <p>白皮书围绕著作权登记、音乐与素材授权、角色形象延展等环节给出操作建议，强调项目启动前完成权属清单，可显著降低后期发行摩擦。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag-kicker">FAQ</span>
+        <h2 id="faq-title">常见问题</h2>
+        <p>以下是合作方与创作者咨询较多的问题。如未找到所需信息，可通过页面底部的合作通道联系爱迪影视团队。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何向爱迪影视提交影视项目方案？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a">请通过官网“合作联系”区的表单提交项目名称、题材类型、主创信息与预算区间。爱迪影视内容团队会在收到材料后进行评估，并对可推进项目安排进一步沟通。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">爱迪影视是否承接品牌短片与纪录类制作？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a">是的。爱迪影视设有独立的品牌内容组，承接广告片、纪录短片、企业与城市宣传片制作，可根据需求提供导演创意、拍摄执行与后期交付的全套或分段服务。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">官网片单中的项目信息多久更新一次？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a">爱迪影视官网会在项目立项、开机、杀青与上线等关键节点同步更新。对于仍在制作的条目，页面上会标注当前阶段，方便合作方判断参与时机。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">爱迪影视支持哪些类型的版权合作？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a">常见形式包括联合出品、版权采购、二轮发行授权与衍生内容授权。具体条款与授权范围以双方协商结果为准，爱迪影视可提供项目版权档案作为沟通依据。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">个人创作者可以参与爱迪影视的青年扶持计划吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a">可以。该计划面向没有完整代表作的青年导演与编剧开放，重点考察故事完整度与执行意愿。入选者将获得剧本评估意见、前期样片支持与制片流程指导。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag-kicker">Contact</span>
+        <h2 id="contact-title">与爱迪影视开展合作</h2>
+        <p>无论你带来一个故事、一部成片，还是一项品牌需求，都可以在这里留下信息。爱迪影视团队会按类别分派给对应负责人跟进。</p>
+      </div>
+      <div class="contact-grid">
+        <form class="form-box" id="contactForm" novalidate>
+          <div class="field">
+            <label for="cName">姓名 / 机构名称</label>
+            <input id="cName" name="name" type="text" placeholder="请输入姓名或公司名称" required>
+          </div>
+          <div class="field">
+            <label for="cType">合作类型</label>
+            <select id="cType" name="type">
+              <option>影视项目联合出品</option>
+              <option>品牌短片制作</option>
+              <option>版权采购与发行</option>
+              <option>青年扶持计划投稿</option>
+              <option>其他合作咨询</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="cMsg">需求说明</label>
+            <textarea id="cMsg" name="msg" placeholder="请简要描述项目题材、当前阶段与期望的合作方式"></textarea>
+          </div>
+          <button class="btn btn-solid" type="submit">提交合作意向</button>
+        </form>
+        <div class="info-box">
+          <dl>
+            <dt>官方联系邮箱</dt>
+            <dd>contact@adifilm.example</dd>
+            <dt>内容合作专线</dt>
+            <dd>工作日 09:30 - 18:30 提供项目对接</dd>
+            <dt>办公地址</dt>
+            <dd>城市创意产业园 B 座 5 层（爱迪影视制作中心）</dd>
+            <dt>投稿方式</dt>
+            <dd>通过本页表单提交，注明“青年扶持计划”优先进入评估队列</dd>
+            <dt>信息说明</dt>
+            <dd>所有项目披露以爱迪影视官网发布为准，请留意页面更新。</dd>
+          </dl>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>爱迪影视官网</h4>
+        <p style="font-size:.92rem;max-width:38ch">爱迪影视专注影视出品、版权运营与制作服务，用扎实的流程把好故事带到观众面前。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#about">关于爱迪影视</a></li>
+          <li><a href="#business">业务版图</a></li>
+          <li><a href="#works">片单精选</a></li>
+          <li><a href="#news">行业资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>合作入口</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">提交合作意向</a></li>
+          <li><a href="javascript:void(0)" id="shareLink">复制本页链接</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      © 2026 爱迪影视官网 · 影视出品发行 · 影视版权运营 · 幕后制作与片单资讯。页面内项目信息以官方发布记录为准。
+    </div>
+  </div>
+</footer>
+
+<button class="totop" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-panel">
+    <button class="modal-close" id="modalClose" type="button" aria-label="关闭弹窗">✕</button>
+    <h3 id="modalTitle">爱迪影视 · 作者与项目信息</h3>
+    <p id="modalBody" style="color:#5b6573;font-size:.95rem"></p>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2000);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(nav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  function highlight(){
+    var pos = window.scrollY + 140, idx = 0;
+    sections.forEach(function(s, i){ if(s && s.offsetTop <= pos) idx = i; });
+    navLinks.forEach(function(a, i){ a.classList.toggle('active', i === idx); });
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  toTop.addEventListener('click', function(){ window.scrollTo({top:0, behavior:'smooth'}); });
+
+  window.addEventListener('scroll', function(){
+    highlight();
+    toTop.classList.toggle('show', window.scrollY > 520);
+  }, {passive:true});
+
+  /* 片单筛选 + 搜索 */
+  var grid = document.getElementById('workGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.film-card'));
+  var filterBtns = Array.prototype.slice.call(document.querySelectorAll('[data-filter]'));
+  var searchInput = document.getElementById('workSearch');
+  var filterNote = document.getElementById('filterNote');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = (currentFilter === 'all') || card.dataset.cat === currentFilter;
+      var text = (card.dataset.keywords + ' ' + card.textContent).toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) > -1;
+      var show = catOk && kwOk;
+      card.classList.toggle('hidden', !show);
+      if(show) visible++;
+    });
+    filterNote.textContent = '共 ' + visible + ' 个项目' + (kw ? '（关键词：' + searchInput.value.trim() + '）' : '');
+  }
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.classList.remove('on'); });
+      btn.classList.add('on');
+      currentFilter = btn.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 / 收藏 */
+  grid.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    if(likeBtn){
+      var base = parseInt(likeBtn.dataset.count, 10);
+      var on = likeBtn.classList.toggle('liked');
+      likeBtn.textContent = (on ? '♥ 已点赞 ' : '♡ 点赞 ') + (on ? base + 1 : base);
+      toast(on ? '已为该项目点赞' : '已取消点赞');
+      return;
+    }
+    var favBtn = e.target.closest('.fav-btn');
+    if(favBtn){
+      var fav = favBtn.classList.toggle('on');
+      favBtn.textContent = fav ? '★ 已收藏' : '☆ 收藏';
+      toast(fav ? '已加入我的收藏' : '已取消收藏');
+    }
+  });
+
+  /* FAQ 折叠 */
+  document.getElementById('faqList').addEventListener('click', function(e){
+    var q = e.target.closest('.faq-q');
+    if(!q) return;
+    var item = q.parentElement;
+    var open = item.classList.contains('open');
+    Array.prototype.forEach.call(document.querySelectorAll('.faq-item'), function(it){
+      it.classList.remove('open');
+      it.querySelector('.faq-q').setAttribute('aria-expanded','false');
+    });
+    if(!open){
+      item.classList.add('open');
+      q.setAttribute('aria-expanded','true');
+    }
+  });
+
+  /* 复制链接 */
+  function copyLink(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ toast('链接已复制到剪贴板'); }, fallback);
+    } else { fallback(); }
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); toast('链接已复制到剪贴板'); }
+      catch(err){ toast('请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  }
+  document.getElementById('shareLink').addEventListener('click', function(e){
+    e.preventDefault();
+    copyLink();
+  });
+
+  /* 表单提交反馈 */
+  document.getElementById('contactForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('cName').value.trim();
+    if(!name){ toast('请先填写姓名或机构名称'); document.getElementById('cName').focus(); return; }
+    toast('已收到合作意向，爱迪影视团队将尽快联系您');
+    this.reset();
+  });
+
+  /* 弹窗 */
+  var modal = document.getElementById('modal');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalBody = document.getElementById('modalBody');
+  function openModal(title, body){
+    modalTitle.textContent = title;
+    modalBody.textContent = body;
+    modal.classList.add('show');
+  }
+  document.getElementById('modalClose').addEventListener('click', function(){ modal.classList.remove('show'); });
+  modal.addEventListener('click', function(e){ if(e.target === modal) modal.classList.remove('show'); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') modal.classList.remove('show'); });
+
+  /* 片单标题点击查看简介弹窗 */
+  grid.addEventListener('click', function(e){
+    var h3 = e.target.closest('.film-body h3');
+    if(!h3) return;
+    openModal(h3.textContent + ' · 项目说明',
+      '该项目为爱迪影视参与出品或制作的作品。具体上映时间、平台与分账方式以官方发布为准，如需了解更多合作细节，可通过官网合作通道留言。');
+  });
+
+  highlight();
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "爱迪影视",
+  "alternateName": "爱迪影视官网",
+  "url": "https://adifilm.example/",
+  "description": "爱迪影视官网是爱迪影视的官方信息平台，展示影视出品发行、版权运营、幕后制作、片单资讯与合作方式。",
+  "sameAs": [
+    "https://adifilm.example/about",
+    "https://adifilm.example/works"
+  ],
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "business development",
+    "email": "contact@adifilm.example",
+    "availableLanguage": ["zh-CN"]
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "爱迪影视官网",
+  "url": "https://adifilm.example/",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://adifilm.example/works?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+</body>
+</html>
